@@ -1,0 +1,510 @@
+.page {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.header {
+  margin-bottom: var(--spacing-xl);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 4px 0 0;
+}
+
+.filters {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 14px 10px 42px;
+  font-size: 14px;
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* Invoice List */
+.invoiceCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.invoiceNumber {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.invoiceDate {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.totalAmount {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* Preview Modal */
+.preview {
+  padding: var(--spacing-md) 0;
+}
+
+.invoiceContainer {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.invoiceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 24px;
+  border-bottom: 3px solid var(--color-primary);
+  margin-bottom: 24px;
+}
+
+.hotelBrand {
+  flex: 1;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logoCircle {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--color-primary), #2d5a6e);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logoImage {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.hotelDetails h2 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  margin: 0 0 8px;
+}
+
+.hotelDetails p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 2px 0;
+}
+
+.invoiceMeta {
+  text-align: right;
+}
+
+.invoiceBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, var(--color-primary), #2d5a6e);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.invoiceNumber {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 8px 0 4px;
+}
+
+.invoiceDate {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.statusBadge {
+  display: inline-flex;
+}
+
+.paidBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #dcfce7;
+  color: #16a34a;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.partialBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #dbeafe;
+  color: #2563eb;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pendingBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #fef3c7;
+  color: #d97706;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Guest Section */
+.guestSection {
+  margin-bottom: 24px;
+}
+
+.guestCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.guestIcon {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--color-primary), #2d5a6e);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.guestInfo {
+  flex: 1;
+}
+
+.guestInfo h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+  margin: 0 0 4px;
+}
+
+.guestName {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 4px;
+}
+
+.guestContact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 2px 0;
+}
+
+.roomInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 24px;
+  background: var(--color-primary);
+  border-radius: 12px;
+  color: white;
+}
+
+.roomLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+.roomNumber {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Items Section */
+.itemsSection {
+  margin-bottom: 24px;
+}
+
+.itemsTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.itemsTable th {
+  background: linear-gradient(135deg, var(--color-primary), #2d5a6e);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.itemsTable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+}
+
+.itemsTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.itemsTable tbody tr:hover {
+  background: #f8fafc;
+}
+
+.itemIcon {
+  font-size: 20px;
+}
+
+.itemAmount {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* Totals Section */
+.totalsSection {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.totalsCard {
+  width: 280px;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+}
+
+.totalsRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.totalsRow span:last-child {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.grandTotal {
+  border-top: 2px solid var(--color-primary);
+  margin-top: 8px;
+  padding-top: 16px;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.grandTotal span:last-child {
+  color: var(--color-primary);
+  font-size: 1.25rem;
+}
+
+.paidRow span {
+  color: var(--color-success);
+}
+
+.balanceRow {
+  border-top: 2px solid var(--color-primary);
+  margin-top: 8px;
+  padding-top: 16px;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.balanceRow span:last-child {
+  color: var(--color-accent);
+  font-size: 1.25rem;
+}
+
+/* Payment Info */
+.paymentInfo {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.infoCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  color: var(--color-primary);
+}
+
+.infoCard > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.infoLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+}
+
+.infoValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border);
+}
+
+.thankYou {
+  margin-bottom: 16px;
+  color: var(--color-primary);
+}
+
+.thankYou svg {
+  margin-bottom: 8px;
+}
+
+.thankYou h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  margin: 0 0 4px;
+}
+
+.thankYou p {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.footerContact {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Actions */
+.invoiceActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-border);
+  margin-top: var(--spacing-lg);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Print Styles */
+@media print {
+  .invoiceContainer {
+    box-shadow: none;
+    padding: 20px;
+  }
+  
+  .invoiceActions {
+    display: none;
+  }
+}
